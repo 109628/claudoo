@@ -1,0 +1,13 @@
+{
+  "name": "claudoo",
+  "version": "1.0.0",
+  "description": "Status bar creature + coin runner for Claude Code",
+  "bin": {
+    "claudoo": "./bin/tm-install.js"
+  },
+  "scripts": {
+    "start": "node bin/tm-game.js"
+  },
+  "keywords": ["claude-code", "status-line", "game"],
+  "license": "MIT"
+}
